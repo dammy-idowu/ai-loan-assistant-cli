@@ -1,0 +1,6 @@
+venv/
+.venv/
+__pycache__/
+.env
+access_bank_loans_clean.csv
+access_bank_loans_removed_rows.csv
