@@ -11,9 +11,9 @@ feature-name (Member code contribution) ──(PR)──▶️ dev (Integration 
 
 
 ### Branch Roles
-* *main*: Production-ready code. Represents the live, final launch state.<br>
-* *dev*: Active integration branch where features are combined, tested, and verified before pushed to `main`.<br>
-* *feature-name*: Short-lived working branches created off dev for individual tasks.<br>
+* *`main`*: Production-ready code. Represents the live, final launch state.<br>
+* *`dev`*: Active integration branch where features are combined, tested, and verified before pushed to `main`.<br>
+* *`feature-name`*: Short-lived working branches created off dev for individual tasks.<br>
 
 ### Step-by-Step Team Member Contribution Flow<br>
 1. *Sync with `dev` and create a feature branch:*
@@ -34,17 +34,17 @@ feature-name (Member code contribution) ──(PR)──▶️ dev (Integration 
 
 ## Project Structure
 
-• ai-loan-assistant-cli/ — Root project directory
-	  • data/ — Stores the two local reference documents used for policy and acquisition Q&A
-		    • salary_advance_policy.pdf — Document covering loan rules, limits, and repayment terms
-	    	• loan_acquisition_guide.pdf — Document detailing step-by-step application procedures
-	  • models/ — Contains the serialized machine learning artifacts for the team's classifier
-	    	• loan_classifier.pkl — Trained model file used for eligibility predictions
-	  • src/ — Core application source code
-	    	• agent.py — Manages the LLM assistant, intent routing, and conversation memory
-        • validation.py — validates the user input into the loan terminal app
-	    	• tools.py — Defines the document search tool and the ML classifier wrapper
-	  • main.py — Application entry point to launch the terminal assistant
-	  • .env — Environment variables and API keys
-	  • requirements.txt — List of Python dependencies
-	  • README.md — Project documentation
+• ai-loan-assistant-cli/ — Root project directory <br>
+	  • data/ — Stores the two local reference documents used for policy and acquisition Q&A<br>
+		    • salary_advance_policy.pdf — Document covering loan rules, limits, and repayment terms<br>
+	    	• loan_acquisition_guide.pdf — Document detailing step-by-step application procedures<br>
+	  • models/ — Contains the serialized machine learning artifacts for the team's classifier<br>
+	    	• loan_classifier.pkl — Trained model file used for eligibility predictions<br>
+	  • src/ — Core application source code<br>
+	    	• agent.py — Manages the LLM assistant, intent routing, and conversation memory<br>
+        • validation.py — validates the user input into the loan terminal app<br>
+	    	• tools.py — Defines the document search tool and the ML classifier wrapper<br>
+	  • main.py — Application entry point to launch the terminal assistant<br>
+	  • .env — Environment variables and API keys<br>
+	  • requirements.txt — List of Python dependencies<br>
+	  • README.md — Project documentation<br>
