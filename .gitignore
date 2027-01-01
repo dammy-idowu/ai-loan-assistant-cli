@@ -4,3 +4,6 @@ __pycache__/
 .env
 access_bank_loans_clean.csv
 access_bank_loans_removed_rows.csv
+# Member 5 generated search files
+data/document_index.faiss
+data/document_metadata.pkl

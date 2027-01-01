@@ -1,0 +1,176 @@
+[
+    {
+        "id": "G1",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G1] Loan Risk and Financial Literacy Guide\nWhat can a loan risk estimate tell me? It gives a broad indication of repayment risk based on the information available to the model. Affordability is a separate question. It concerns whether a particular repayment would fit into a budget after other commitments.\nThis assistant can explain financial concepts, interpret a risk estimate and answer questions about the Salary Advance FAQ. It has no access to bank records. It cannot submit a loan application, check its status, approve a loan or reject one."
+    },
+    {
+        "id": "G2",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G2] What information does a risk estimate use?\nThe six inputs are age in whole years, monthly income in naira, the requested loan amount in naira, credit score, completed years of employment and number of dependants. The assistant calculates the debt ratio automatically.\nFor example, a 35-year-old applicant earning ₦300,000 a month might request ₦1,800,000, have a credit score of 650, have worked for seven years and support two dependants. The requested amount is the full sum the applicant wants to borrow. It differs from the amount due each month. General questions about loan terms or risk labels require no applicant details."
+    },
+    {
+        "id": "G3",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G3] How is the debt ratio calculated?\nHere, the debt ratio compares the requested loan amount with one year of income. Multiply monthly income by 12, divide the requested amount by that annual figure and round the result to three decimal places. Monthly income must be greater than zero.\nAt ₦300,000 a month, annual income is ₦3,600,000. A request for ₦1,800,000 gives a ratio of 0.500. A request for ₦3,600,000 gives 1.000. A ratio above 1 means the amount requested exceeds a year's income.\nA ratio of 0.500 means the request equals half a year's income. It does not mean half of each pay cheque will go towards repayment. This calculation uses neither the interest rate nor the repayment schedule."
+    },
+    {
+        "id": "G4",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G4] What do class 1 and class 0 mean?\nClass 1 means the model estimates higher risk. Class 0 means it estimates lower risk. The numbers identify categories. A 1 does not mean a 100% chance of default, and a 0 does not mean zero risk.\nEither estimate can be wrong. Someone classified as higher risk may repay on time, while someone classified as lower risk may struggle to repay. A lower-risk result does not guarantee approval, and a higher-risk result does not mean a bank has rejected an application."
+    },
+    {
+        "id": "G5",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G5] Can the Salary Advance FAQ tell me what rate I will get?\nThe Salary Advance FAQ describes the product terms published in that document. It covers questions such as how repayment works and whether early repayment is possible. Published terms can change.\nA rate or borrowing limit quoted in the FAQ cannot establish the rate or amount a particular applicant would receive today. A risk classification also cannot establish eligibility or confirm a personal offer. For current terms or an individual offer, contact Access Bank through its official channels."
+    },
+    {
+        "id": "G6",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G6] Why can two applicants with the same income get different results?\nThe model considers seven values together. Age, monthly income, loan amount, credit score, employment years and number of dependants are the six inputs. The seventh value is the debt ratio, calculated from the amount requested and monthly income.\nConsider two applicants who each earn ₦300,000 a month. One requests ₦900,000 and the other requests ₦2,700,000. Their debt ratios are 0.250 and 0.750 respectively. Even with the same income, the model sees different loan amounts and ratios. The two requests could still receive the same risk label."
+    },
+    {
+        "id": "G7",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G7] What does a credit score tell me?\nA credit score summarises aspects of a person's credit history in a single number. Creditworthiness is the broader question of how likely someone is to meet their repayment obligations. A score alone cannot show how much money remains after household expenses.\nThe assistant accepts whole-number scores from 300 to 850. That range describes the values it can process. A score of 650 falls within the range, but this guide gives no minimum score for loan approval. The assistant cannot look up a credit report or explain how a particular score was calculated."
+    },
+    {
+        "id": "G8",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G8] How do employment history and dependants affect affordability?\nYears of employment describe how long someone has worked. They do not show how regular the person's income is. Two people with seven years of employment could have very different monthly earnings or periods without pay.\nA dependant is someone who relies on the applicant for financial support. The number of dependants gives no detail about the cost of that support. Two households with the same income and number of dependants may spend different amounts on rent, food, education and existing repayments. The risk estimate has no detailed household budget from which to calculate what either household can afford."
+    },
+    {
+        "id": "G9",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G9] What is the difference between a missed payment, default and predicted risk?\nA missed payment means a scheduled payment was not made when due. The loan agreement sets out when a failure to meet repayment obligations counts as default. A repayment date, an outstanding balance and a risk estimate each answer a different question.\nA higher-risk prediction alone provides no evidence that a payment has been missed or a loan is in default. The assistant cannot see payment history, verify an outstanding balance or confirm whether a payment has reached a lender."
+    },
+    {
+        "id": "G10",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G10] Can a model with high accuracy still miss higher-risk cases?\nYes. Overall accuracy counts correct classifications across all cases. When one class is much more common, the overall figure can hide mistakes in the smaller group.\nFor example, consider 500 cases with 464 labelled lower risk and 36 labelled higher risk. Calling every case lower risk would give 464 correct answers, or 92.8% accuracy, while missing all 36 higher-risk cases. This example illustrates why overall accuracy alone is incomplete. The 92.8% figure says nothing about an individual's chance of repayment or the reliability of a particular prediction."
+    },
+    {
+        "id": "G11",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G11] Why did the model give me this classification?\nThe label tells you which category the model selected. It does not identify the deciding factor or show how much each input contributed. For example, a higher-risk result for a request above one year's income does not prove the debt ratio caused that result.\nAn incorrect income or a misplaced zero in the loan amount changes the information the model receives. Even with correct inputs, the estimate cannot account for details outside those inputs, such as a recent change in household expenses. A change in one value does not guarantee a different classification."
+    },
+    {
+        "id": "G12",
+        "source": "loan_guide.txt",
+        "page": null,
+        "text": "[G12] What financial information should I keep private?\nQuestions about credit scores, debt ratios, risk labels and product terms can be answered without identifying you. A risk estimate requires six numerical inputs, but no name, phone number, address, bank account number or Bank Verification Number (BVN). Income and credit scores are sensitive even without a name.\nKeep personal financial records private. Avoid sharing bank statements, identity documents or screenshots containing account details with the assistant. Never share a PIN, password or one-time passcode. For help with a specific account or transaction, use the bank's official support channels."
+    },
+    {
+        "id": "FAQ_Q1",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "1. What is the Salary Advance loan? \nIt is an instant digital loan product, under the PayDay Loan scheme, which is \ntargeted at Access Bank customers who receive their salary in their Access Bank \naccount, and meet the Bank’s risk acceptance criteria (RAC)."
+    },
+    {
+        "id": "FAQ_Q2",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "2. How do I request for a Salary Advance Loan? \nYou can request for a Salary Advance Loan through any of the following ways: \n- \nDial the USSD code *901*11# \n- \nQuickBucks  \n• Download the QuickBucks app, available on the Google Playstore \nor iOS App Store \n• Or click here to visit the QuickBucks website \n- \nGo to the AccessMore App and select Loans & Investments"
+    },
+    {
+        "id": "FAQ_Q3",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "3. Does my salary account have to be in Access Bank before I can apply for \nSalary Advance? \nYes, your salary account needs to be in Access Bank and needs to be active for \nat least six (6) months before you can access a Salary Advance loan."
+    },
+    {
+        "id": "FAQ_Q4",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "4. What are the rates/fee for Salary Advance? \nThe interest rate for Salary Advance is 10% on reducing balance. Other charges \ninclude a 1% management fee, and 1% credit life insurance, which are taken \nupfront."
+    },
+    {
+        "id": "FAQ_Q5",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "5. What is the tenor for the Salary Advance loan? \nSix (6) months/180 days."
+    },
+    {
+        "id": "FAQ_Q6",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "6. How much can I get with Salary Advance? \nThe maximum amount (i.e. eligible amount) you can get is 200% of your monthly \nsalary, less any active loans at the Bank; subject to a maximum of ₦5,000,000. \nYour eligibility is displayed when you request for the loan."
+    },
+    {
+        "id": "FAQ_Q7",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "7. How much salary should I earn to qualify for Salary Advance loan? \nTo qualify for Salary Advance, you must earn a minimum ₦30,000."
+    },
+    {
+        "id": "FAQ_Q8",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 1,
+        "text": "8. What else can affect my eligibility? \nYour eligibility will be affected by any of the following: \n1. If you have any outstanding loan(s) in Access Bank or other banks. \n2. If you apply using a phone number that is not linked to your BVN. \n3. If there is no evidence that you received salary payment in the previous \nmonth. \n4. If you have taken previous digital loan and exceeded your eligible amount."
+    },
+    {
+        "id": "FAQ_Q9",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "9. What if I have other existing loans, can I still get a Salary Advance loan? \nWhere you have existing loans, the equated monthly instalment (EMI)/ monthly \nrepayment(s) will be used in calculating your eligible amount. Your eligibility \namount will therefore be 200% of your monthly salary, less any EMI. If the monthly \nrepayment is higher than your eligible amount, you will not be able to take a Salary \nAdvance loan."
+    },
+    {
+        "id": "FAQ_Q10",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "10. How long does it take to get a loan? \nOnce your loan request is successful, your Access Bank account is credited \ninstantly. However, in some rare cases, it may take up to 24 hours to process \nbefore disbursement into your account. In such an event, we will notify you of any \ndelays."
+    },
+    {
+        "id": "FAQ_Q11",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "11. How many times can I request for a loan? \nAs many times as you may like, if you have not exceeded your eligible amount."
+    },
+    {
+        "id": "FAQ_Q12",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "12. When is the Salary Advance loan due for repayment? \nYour Salary Advance loan will be due for repayment every month for a cycle of \nsix (6) months tenor, from the date the loan was disbursed into your account \n(anniversary date), and the repayment amount will be automatically deducted \nfrom your account."
+    },
+    {
+        "id": "FAQ_Q13",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "13. Can I liquidate my Salary Advance loan early? \nCustomers are at liberty to pay off their loan at their convenience. Interested \ncustomers can self-liquidate their salary advance loan via USSD or the \nQuickBucks platform. Alternatively, customers can contact Access Bank on \n+2347003000000 \nor \n0201-2712005; \nor \nsend \nan \ne-mail \nto \ncontactcenter@accessbankplc.com; or visit any Access Bank branch to liquidate \ntheir loans."
+    },
+    {
+        "id": "FAQ_Q14",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "14. What happens if my account is not funded for repayment on the due date? \nThe loan amount will be deducted from any inflow into the customer’s account. \nWhere the loan us past due, deduction will be made from any account linked to \nyour BVN."
+    },
+    {
+        "id": "FAQ_Q15",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 2,
+        "text": "15. Is there any penalty for not repaying the loan on time? \nCustomers will face a 1% penal charge per month for defaulting on the loan from \n30 days past due."
+    },
+    {
+        "id": "FAQ_page_3",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 3,
+        "text": "www.accessbankplc.com \n \n \n \n16. Are there other instant digital loans for salary earners with longer \nrepayment plans? \nYes, there are. Please see the table below for other instant digital loan products \navailable. \n \nLoan Type \nAvailable to \nLoan Amount \nRepayment Plan \nPricing \nPayDay Loan \n(PDLP) \n \nSalary account \nholders with \nAccess Bank \n \nUp to 75% of \nmonthly salary, \nsubject to a max. \nof ₦1,000,000 \n \nAgainst next \nsalary payment or \n30 days \n(whichever comes \nfirst) \n \nInterest Rate: \n12% \n \nManagement Fee: \n1% \n \nCredit life insurance \n0.5% \n \n \nOther bank \ncustomers whose \nsalaries are \nprocessed \nthrough Remita, \neTranzact, Zinox \nGroup/Konga \nPay, and \nPrimusPlus \n \nUp to 50% of \nmonthly salary, \nsubject to a max. \nof ₦500,000 \n \nAgainst next \nsalary payment or \n30 days \n(whichever comes \nfirst). \n \nYour repayment \nwill be deducted \nfrom your next \nsalary and paid \ninto your Access \nBank account. \n \n \nInterest Rate: \n13% \n \nManagement Fee: \n1% \n \nCredit Life \nInsurance: 0.5% \n \n \n \n \n \n \n \n \n \n \n \n \nPayDay Extra \n(PDLE) \n \nSalary account \nholders with \nAccess Bank  \nUp to 100% of \nmonthly salary, \nsubject to a \nmaximum of \n₦2,000,000 \n \n90 days with \nrepayment over \nthree (3) monthly \ninstalments \nInterest Rate: \n11% (on reducing \nbalance) \n \nManagement Fee: \n1% \n \nCredit Life \nInsurance: 0.7% \n \nOther bank \ncustomers whose \nsalaries are paid \nthrough Remita, \neTranzact, Zinox \nGroup/Konga \nPay, and \nPrimusPlus \nUp to 80% of \nmonthly salary, \nsubject to a \nmaximum of \n₦1,000,000 \n \n90 days with \nrepayment over \nthree (3) monthly \ninstalments \nInterest Rate \n11% (on reducing \nbalance) \n \nManagement fee: \n1% \n \nCredit Life \nInsurance: 0.7%"
+    },
+    {
+        "id": "FAQ_page_4",
+        "source": "Salary-Advance-FAQs.pdf",
+        "page": 4,
+        "text": "www.accessbankplc.com \n \n \nSmall Ticket \nPersonal  \nLoan (STPL) \n \nSalary account \nholders with \nAccess Bank who \nearn a minimum \nof ₦30,000 \n \nUp to 400% of \nmonthly salary, \nsubject to a \nmaximum of \n₦10,000,000 \n \n365 days with \nrepayment over \ntwelve (12) \nmonthly \ninstalments \n \nInterest Rate: \n9% (on reducing \nbalance) \n \nManagement Fee: \n1% \n \nCredit Life \nInsurance: 1.2% \n \nDevice \nFinance \n(DFPS) \n \nSalary account \nholders with \nAccess Bank  \nUp to 33% of \nannual salary, but \nsubject to a max. \nof ₦500,000 \nwithout equity \ncontribution and \n₦2,000,000 with \nequity \ncontribution. \n \nUp to 365 days \nwith repayment \nover twelve (12) \nmonthly \ninstalments \nInterest Rate:  \n30% p.a. \n \nManagement Fee: \n1% \nCredit Life \nInsurance: 1% \n \nLending Against \nTurnover (RLAT) \n \nIndividual account \nholders with \nAccess Bank, with \nunverified salaries  \nUp to 30% of \naverage monthly \nturnover, subject \nto a maximum of \n₦1,000,000. \n \n90 days with \nrepayment over \nthree (3) monthly \ninstalments \nInterest Rate:  \n11% - 15% \n \nManagement Fee: \n1% \n \nCredit Life \nInsurance:  \n0% - 1.5% \n \n  \nLATO Trader \n(TLAT) \n \nTrader account \nholders with \nAccess Bank \nUp to 20% of \naverage monthly \nturnover, subject to \na maximum of \n₦500,000. \n \n90 days with \nrepayment over \nthree (3) monthly \ninstalments \nInterest Rate: 12% \nManagement Fee: \n1% \n \nKeyman Insurance: \n0.7% \n \n*Please note that all fees will be take upfront at the point of disbursal"
+    }
+]
