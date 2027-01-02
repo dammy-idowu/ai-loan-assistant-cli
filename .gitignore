@@ -1,6 +1,9 @@
-venv/
-.venv/
-__pycache__/
+# API key
 .env
-access_bank_loans_clean.csv
-access_bank_loans_removed_rows.csv
+
+# Virtual environment
+univenv
+
+# Python cache files
+__pycache__/
+.vscode/
