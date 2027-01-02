@@ -1,0 +1,9 @@
+# API key
+.env
+
+# Virtual environment
+univenv
+
+# Python cache files
+__pycache__/
+*.py[cod]

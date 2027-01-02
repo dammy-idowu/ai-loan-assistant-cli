@@ -1,0 +1,31 @@
+# EDA & Data Manipulation
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
+ipykernel
+typing
+
+# Machine Learning
+scikit-learn
+
+# AI, RAG & Orchestration
+langchain
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-openai
+langchain-core
+langgraph
+chromadb
+sentence-transformers
+python-dotenv
+dotenv
+openai
+pypdf
+ragas
+ddgs
+faiss-cpu
+
+
